@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="296" viewBox="0 0 1200 296">
-<title>Lotus · Game AI &amp; Algorithms</title>
+<title>Lotus · Game AI, Algorithms &amp; Finance</title>
 <desc>A knight above an isometric dots-and-boxes board. Two mint squares share one edge.</desc>
 <defs>
 <linearGradient id="base" x2="1" y2=".48"><stop stop-color="#0b1829"/><stop offset=".55" stop-color="#102f39"/><stop offset="1" stop-color="#102334"/></linearGradient>
@@ -186,7 +186,7 @@
 <path d="M392 36L382 51Q367 41 355 43Q346 44 347 50Q347 55 365 59Q395 65 394 84Q393 107 363 109Q341 110 324 97L334 82Q349 93 363 92Q373 91 372 85Q372 79 355 75Q325 69 326 50Q327 27 356 25Q377 24 392 36Z"/>
 <circle cx="419" cy="95" r="13" fill="#ffb56b"/>
 </g>
-<text x="82" y="229" fill="#8ce8cd" font-family="Consolas, 'Courier New', monospace" font-size="27" font-weight="bold" letter-spacing="3.6">GAME AI / ALGORITHMS</text>
+<text x="82" y="229" fill="#8ce8cd" font-family="Consolas, 'Courier New', monospace" font-size="24" font-weight="bold" letter-spacing="1.6">GAME AI / ALGORITHMS / FINANCE</text>
 <g fill="none" stroke="#8ac5bc" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 10">
 <path d="M547 201Q619 99 707 103T778 68"/>
 <path d="M1036 102Q1103 23 1176 55"/></g>

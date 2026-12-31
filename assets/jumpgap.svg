@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<title>JumpGap · Two price reactions</title>
+<rect width="48" height="48" rx="12" fill="#e2d4ff"/>
+<path d="M8 31L15 28L21 30L29 15L39 12V27L30 28L22 34L15 32L8 35Z" fill="#c5adef"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 31L15 28L21 30L29 15L38 12" stroke="#543384" stroke-width="3.5"/>
+<path d="M8 35L15 32L22 34L30 28L38 27" stroke="#8556bd" stroke-width="3"/>
+</g>
+<circle cx="38" cy="12" r="3.1" fill="#543384"/>
+<circle cx="38" cy="27" r="2.8" fill="#8556bd"/>
+</svg>
